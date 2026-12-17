@@ -1,0 +1,25 @@
+@{ ViewData["Title"] = "Home"; }
+
+<section class="hero">
+    <div>
+        <h1>Toda <em>AMIZADE</em><br />Começa Com<br />Um <em>MATCH</em></h1>
+        <a asp-controller="Animal" asp-action="Index" class="btn">Acessar</a>
+    </div>
+    <img src="~/img/CachorroGato.svg" alt="Cachorro e gato" />
+</section>
+
+<h2 class="titulo">Porque usar o PetMatch?</h2>
+<section class="motivos">
+   <article><span><svg viewBox="0 0 24 24" width="44" height="44" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5 4 5.5v6c0 5 3.400 8.500 8 10 4.600-1.500 8-5 8-10v-6z"/><path d="m8.500 12 2.500 2.500 4.500-5"/></svg></span><h3>SEGURANÇA</h3><p>Fotos reais, histórico de vacinação, orientação de posse responsável.</p></article>
+    <article><span>&#127911;&#xFE0E;</span><h3>SUPORTE</h3><p>Dicas de adaptação nos primeiros dias e lembretes de cuidados básicos.</p></article>
+    <article><span>&#128172;&#xFE0E;</span><h3>COMUNICAÇÃO</h3><p>Formulários estruturados e mensagens centralizadas poupam tempo a protetores, abrigos e adotantes.</p></article>
+</section>
+
+<section class="anuncie">
+    <div>
+        <h2>Anuncie pets<br />para adoção</h2>
+        <a asp-controller="Animal" asp-action="Create" class="btn">Divulgar pet</a>
+        <a asp-controller="Animal" asp-action="Index" class="btn btn--amarelo">Adotar pet</a>
+    </div>
+    <img src="~/img/cachorroGato2.svg" alt="Cachorro e gato sentados" />
+</section>

@@ -1,0 +1,26 @@
+@model UsuarioCreateViewModel
+@{
+    var editando = ViewContext.RouteData.Values["action"]?.ToString() == "Edit";
+    ViewData["Title"] = (editando ? "Editar " : "Cadastrar ") + "usuário";
+}
+
+<form class="cadastro" method="post" enctype="multipart/form-data" asp-antiforgery="true" novalidate>
+        <label class="foto">
+            @if (Model.FotoAtual != null) { <img src="@Model.FotoAtual" alt="Foto atual" /> } else { <img hidden alt="Prévia" /> }
+            <strong>&#9998; Adicionar foto</strong><small>Clique para selecionar uma imagem</small>
+            <input asp-for="Foto" type="file" accept="image/*" onchange="const i=this.parentNode.querySelector('img');if(this.files[0]){i.src=URL.createObjectURL(this.files[0]);i.hidden=false}" />
+        </label>
+        <span asp-validation-for="Foto"></span>
+        <div><label asp-for="NomeCompleto"></label><input asp-for="NomeCompleto" /><span asp-validation-for="NomeCompleto"></span></div>
+        <div class="dupla">
+            <div><label asp-for="Email"></label><input asp-for="Email" placeholder="ex: joao.silva@email.com" /><span asp-validation-for="Email"></span></div>
+            <div><label asp-for="Senha"></label><input asp-for="Senha" placeholder="@(editando ? "Deixe em branco para manter" : "Informe a senha")" autocomplete="new-password" /><span asp-validation-for="Senha"></span></div>
+            @if (User.IsInRole("admin"))
+            {
+                <div><label asp-for="TipoUsuario"></label><select asp-for="TipoUsuario"><option value="usuario">Usuário</option><option value="admin">Administrador</option></select><span asp-validation-for="TipoUsuario"></span></div>
+            }
+        </div>
+        <button class="btn btn--linha">@(editando ? "SALVAR" : "CADASTRAR")</button>
+</form>
+
+@section Scripts { <partial name="_ValidationScriptsPartial" /> }

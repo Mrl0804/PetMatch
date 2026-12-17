@@ -1,0 +1,24 @@
+@model AnimalCreateViewModel
+@{
+    var editando = ViewContext.RouteData.Values["action"]?.ToString() == "Edit";
+    ViewData["Title"] = (editando ? "Editar " : "Cadastrar ") + "pet";
+}
+
+<form class="cadastro" method="post" enctype="multipart/form-data" asp-antiforgery="true" novalidate>
+        <label class="foto">
+            @if (Model.FotoAtual != null) { <img src="@Model.FotoAtual" alt="Foto atual" /> } else { <img hidden alt="Prévia" /> }
+            <strong>&#9998; Adicionar foto</strong><small>Clique para selecionar uma imagem</small>
+            <input asp-for="Foto" type="file" accept="image/*" onchange="const i=this.parentNode.querySelector('img');if(this.files[0]){i.src=URL.createObjectURL(this.files[0]);i.hidden=false}" />
+        </label>
+        <span asp-validation-for="Foto"></span>
+        <div><label asp-for="Nome"></label><input asp-for="Nome" /><span asp-validation-for="Nome"></span></div>
+        <div class="dupla">
+            <div><label asp-for="Especie"></label><select asp-for="Especie"><option value="">Informe a espécie</option><option>Cachorro</option><option>Gato</option><option>Coelho</option><option>Pássaro</option><option>Roedor</option><option>Outro</option></select><span asp-validation-for="Especie"></span></div>
+            <div><label asp-for="Genero"></label><select asp-for="Genero"><option value="">Informe o gênero</option><option>Macho</option><option>Fêmea</option></select><span asp-validation-for="Genero"></span></div>
+            <div><label asp-for="Cor"></label><input asp-for="Cor" placeholder="ex: Caramelo" /><span asp-validation-for="Cor"></span></div>
+            <div><label asp-for="DataNascimento"></label><input asp-for="DataNascimento" type="date" /><span asp-validation-for="DataNascimento"></span></div>
+        </div>
+        <button class="btn btn--linha">@(editando ? "SALVAR" : "CADASTRAR")</button>
+</form>
+
+@section Scripts { <partial name="_ValidationScriptsPartial" /> }

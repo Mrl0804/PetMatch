@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - PetMatch</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+</head>
+<body>
+    @if (ViewData["SemTopo"] == null)
+    {
+        <header class="topbar">
+            <a asp-controller="Home" asp-action="Index"><img class="logo" src="~/img/LogoHeader.svg" alt="PetMatch" /></a>
+            <form class="busca" asp-controller="Animal" asp-action="Index" method="get">
+                <button aria-label="Buscar">&#128269;&#xFE0E;</button>
+                <input type="search" name="busca" aria-label="Buscar pets" />
+            </form>
+            <nav class="nav">
+                @if (User.Identity?.IsAuthenticated == true)
+                {
+                    <a asp-controller="Animal" asp-action="Index" class="btn btn--linha">Pets</a>
+                    @if (User.IsInRole("admin")) { <a asp-controller="Usuario" asp-action="Index">Usuários</a> }
+                    <a asp-controller="Animal" asp-action="Create" class="btn btn--amarelo">Novo pet</a>
+                    @if (User.IsInRole("admin")) { <a asp-controller="Usuario" asp-action="Create">Novo usuário</a> }
+                    <form asp-controller="Login" asp-action="Sair" method="post"><button class="btn btn--linha">Sair</button></form>
+                }
+                else
+                {
+                    <a asp-controller="Login" asp-action="Index" class="btn btn--linha">Login</a>
+                    <a asp-controller="Usuario" asp-action="Create" class="btn btn--amarelo">Cadastro</a>
+                }
+            </nav>
+        </header>
+    }
+
+    <main class="container main">
+        @if (TempData["Sucesso"] is string msg)
+        {
+            <div class="alert alert--success">@msg</div>
+        }
+        @RenderBody()
+    </main>
+
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

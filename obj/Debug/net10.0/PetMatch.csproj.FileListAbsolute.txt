@@ -1,0 +1,466 @@
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\appsettings.Development.json
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\appsettings.json
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\PetMatch.staticwebassets.runtime.json
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\PetMatch.staticwebassets.endpoints.json
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\PetMatch.exe
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\PetMatch.deps.json
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\PetMatch.runtimeconfig.json
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\PetMatch.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\PetMatch.pdb
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\Azure.Core.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\Azure.Identity.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\Humanizer.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\Microsoft.Build.Framework.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\Microsoft.CodeAnalysis.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\Microsoft.CodeAnalysis.ExternalAccess.RazorCompiler.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\Microsoft.Data.SqlClient.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\Microsoft.Identity.Client.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\Microsoft.Identity.Client.Broker.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\Microsoft.Identity.Client.NativeInterop.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\Microsoft.SqlServer.Server.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\Microsoft.VisualStudio.SolutionPersistence.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\Mono.TextTemplating.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\Newtonsoft.Json.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\System.ClientModel.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\System.CodeDom.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\System.Composition.AttributedModel.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\System.Composition.Convention.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\System.Composition.Hosting.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\System.Composition.Runtime.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\System.Composition.TypedParts.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\System.Configuration.ConfigurationManager.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\System.Memory.Data.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\cs\Microsoft.Data.SqlClient.resources.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\de\Microsoft.Data.SqlClient.resources.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\es\Microsoft.Data.SqlClient.resources.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\it\Microsoft.Data.SqlClient.resources.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\pl\Microsoft.Data.SqlClient.resources.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\tr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\runtimes\unix\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\runtimes\win\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\runtimes\linux-x64\native\libmsalruntime.so
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\runtimes\osx-arm64\native\msalruntime_arm64.dylib
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\runtimes\osx-x64\native\msalruntime.dylib
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\runtimes\win-arm64\native\msalruntime_arm64.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\runtimes\win-x64\native\msalruntime.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\runtimes\win-x86\native\msalruntime_x86.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\bin\Debug\net10.0\runtimes\win\lib\net10.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\obj\Debug\net10.0\PetMatch.csproj.AssemblyReference.cache
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\obj\Debug\net10.0\PetMatch.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\obj\Debug\net10.0\PetMatch.AssemblyInfoInputs.cache
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\obj\Debug\net10.0\PetMatch.AssemblyInfo.cs
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\obj\Debug\net10.0\PetMatch.csproj.CoreCompileInputs.cache
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\obj\Debug\net10.0\PetMatch.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\obj\Debug\net10.0\PetMatch.RazorAssemblyInfo.cache
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\obj\Debug\net10.0\PetMatch.RazorAssemblyInfo.cs
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\obj\Debug\net10.0\scopedcss\bundle\PetMatch.styles.css
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\obj\Debug\net10.0\compressed\7ektxws7qu-{0}-diluwuslo9-diluwuslo9.gz
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\obj\Debug\net10.0\compressed\5fr92ckzzi-{0}-61n19gt1b8-61n19gt1b8.gz
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\obj\Debug\net10.0\compressed\ptvygsxggo-{0}-73q6zuz3ej-73q6zuz3ej.gz
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\obj\Debug\net10.0\compressed\1n4xh09756-{0}-tpq4jdoqu1-tpq4jdoqu1.gz
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\obj\Debug\net10.0\compressed\wtk8qo9pur-{0}-envoutqdft-envoutqdft.gz
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\obj\Debug\net10.0\compressed\os4nqdi0uz-{0}-tz5rth789g-tz5rth789g.gz
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\obj\Debug\net10.0\compressed\3dltpw4dwk-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\obj\Debug\net10.0\compressed\lymwyv5ar9-{0}-bqjiyaj88i-bqjiyaj88i.gz
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\obj\Debug\net10.0\compressed\2ym52jq4og-{0}-c2jlpeoesf-c2jlpeoesf.gz
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\obj\Debug\net10.0\compressed\5yn739tia2-{0}-erw9l3u2r3-erw9l3u2r3.gz
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\obj\Debug\net10.0\compressed\6aztalgxyl-{0}-aexeepp0ev-aexeepp0ev.gz
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\obj\Debug\net10.0\compressed\g7e07w9v3i-{0}-d7shbmvgxk-d7shbmvgxk.gz
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\obj\Debug\net10.0\compressed\o9frnqa1lz-{0}-ausgxo2sd3-ausgxo2sd3.gz
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\obj\Debug\net10.0\compressed\s3i4ymq3ro-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\obj\Debug\net10.0\compressed\hxvvung1xu-{0}-cosvhxvwiu-cosvhxvwiu.gz
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\obj\Debug\net10.0\compressed\y8dbv8p4fw-{0}-ub07r2b239-ub07r2b239.gz
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\obj\Debug\net10.0\compressed\2p2ouoidy8-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\obj\Debug\net10.0\compressed\e5stw8dpq4-{0}-b7pk76d08c-b7pk76d08c.gz
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\obj\Debug\net10.0\compressed\kfrienwd0b-{0}-fsbi9cje9m-fsbi9cje9m.gz
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\obj\Debug\net10.0\compressed\rdwufgqzpx-{0}-rzd6atqjts-rzd6atqjts.gz
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\obj\Debug\net10.0\compressed\tcvtryx1i8-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\obj\Debug\net10.0\compressed\x0hshhmqer-{0}-dxx9fxp4il-dxx9fxp4il.gz
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\obj\Debug\net10.0\compressed\on5q70mhpo-{0}-jd9uben2k1-jd9uben2k1.gz
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\obj\Debug\net10.0\compressed\fx1yt5lf5j-{0}-khv3u5hwcm-khv3u5hwcm.gz
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\obj\Debug\net10.0\compressed\ym7bslf2dz-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\obj\Debug\net10.0\compressed\dhcx13qfev-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\obj\Debug\net10.0\compressed\st96xdqkir-{0}-c2oey78nd0-c2oey78nd0.gz
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\obj\Debug\net10.0\compressed\y6d8skzerx-{0}-tdbxkamptv-tdbxkamptv.gz
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\obj\Debug\net10.0\compressed\2tgwrjeefk-{0}-j5mq2jizvt-j5mq2jizvt.gz
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\obj\Debug\net10.0\compressed\bl5b8t922r-{0}-06098lyss8-06098lyss8.gz
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\obj\Debug\net10.0\compressed\pvg8onuo2h-{0}-nvvlpmu67g-nvvlpmu67g.gz
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\obj\Debug\net10.0\compressed\puq61z1ibs-{0}-s35ty4nyc5-s35ty4nyc5.gz
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\obj\Debug\net10.0\compressed\7e19ryuehl-{0}-pj5nd1wqec-pj5nd1wqec.gz
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\obj\Debug\net10.0\compressed\0v7ryuldpa-{0}-46ein0sx1k-46ein0sx1k.gz
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\obj\Debug\net10.0\compressed\kv2hfui76n-{0}-v0zj4ognzu-v0zj4ognzu.gz
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\obj\Debug\net10.0\compressed\aaeu2z77by-{0}-37tfw0ft22-37tfw0ft22.gz
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\obj\Debug\net10.0\compressed\byr97nk9sh-{0}-hrwsygsryq-hrwsygsryq.gz
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\obj\Debug\net10.0\compressed\jtaiwpy4jx-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\obj\Debug\net10.0\compressed\9na0r4xwco-{0}-ft3s53vfgj-ft3s53vfgj.gz
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\obj\Debug\net10.0\compressed\9hpo5qh3t1-{0}-6cfz1n2cew-6cfz1n2cew.gz
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\obj\Debug\net10.0\compressed\mk4p44x87l-{0}-6pdc2jztkx-6pdc2jztkx.gz
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\obj\Debug\net10.0\compressed\71pnm3jic2-{0}-493y06b0oq-493y06b0oq.gz
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\obj\Debug\net10.0\compressed\r8ub23ifi1-{0}-iovd86k7lj-iovd86k7lj.gz
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\obj\Debug\net10.0\compressed\e5kua6dzy0-{0}-vr1egmr9el-vr1egmr9el.gz
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\obj\Debug\net10.0\compressed\73yx8r4pzm-{0}-kbrnm935zg-kbrnm935zg.gz
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\obj\Debug\net10.0\compressed\9b2nz7dtj0-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\obj\Debug\net10.0\compressed\ynbswtra0s-{0}-y7v9cxd14o-y7v9cxd14o.gz
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\obj\Debug\net10.0\compressed\drw4sgzryz-{0}-notf2xhcfb-notf2xhcfb.gz
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\obj\Debug\net10.0\compressed\x9kwgybp2d-{0}-h1s4sie4z3-h1s4sie4z3.gz
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\obj\Debug\net10.0\compressed\zy55tg2iun-{0}-63fj8s7r0e-63fj8s7r0e.gz
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\obj\Debug\net10.0\compressed\25ker43fi1-{0}-0j3bgjxly4-0j3bgjxly4.gz
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\obj\Debug\net10.0\compressed\ccedd3yjax-{0}-47otxtyo56-47otxtyo56.gz
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\obj\Debug\net10.0\compressed\4q7bz1uyr1-{0}-4v8eqarkd7-4v8eqarkd7.gz
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\obj\Debug\net10.0\compressed\teh3769iow-{0}-356vix0kms-356vix0kms.gz
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\obj\Debug\net10.0\compressed\q6ocrqlls3-{0}-83jwlth58m-83jwlth58m.gz
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\obj\Debug\net10.0\compressed\0d85vnjtxa-{0}-mrlpezrjn3-mrlpezrjn3.gz
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\obj\Debug\net10.0\compressed\b0ew1gx1vf-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\obj\Debug\net10.0\compressed\awce0mf88p-{0}-ag7o75518u-ag7o75518u.gz
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\obj\Debug\net10.0\compressed\t7wscqxb2k-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\obj\Debug\net10.0\compressed\7c5kot00bw-{0}-0i3buxo5is-0i3buxo5is.gz
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\obj\Debug\net10.0\compressed\e8bs589h16-{0}-o1o13a6vjx-o1o13a6vjx.gz
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\obj\Debug\net10.0\compressed\ur3laki3a3-{0}-ttgo8qnofa-ttgo8qnofa.gz
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\obj\Debug\net10.0\compressed\ugesunhcy3-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\obj\Debug\net10.0\compressed\s90lyl9uo4-{0}-muycvpuwrr-muycvpuwrr.gz
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\obj\Debug\net10.0\compressed\eykqjbwzka-{0}-87fc7y1x7t-87fc7y1x7t.gz
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\obj\Debug\net10.0\compressed\ujfs8ap441-{0}-mlv21k5csn-mlv21k5csn.gz
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\obj\Debug\net10.0\staticwebassets.development.json
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\obj\Debug\net10.0\swae.build.ex.cache
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\obj\Debug\net10.0\PetMatch.csproj.Up2Date
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\obj\Debug\net10.0\PetMatch.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\obj\Debug\net10.0\refint\PetMatch.dll
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\obj\Debug\net10.0\PetMatch.pdb
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\obj\Debug\net10.0\PetMatch.genruntimeconfig.cache
+C:\Users\42820593895\Downloads\PetMatch 4\PetMatch\obj\Debug\net10.0\ref\PetMatch.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\appsettings.Development.json
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\appsettings.json
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\PetMatch.staticwebassets.endpoints.json
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\PetMatch.staticwebassets.runtime.json
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\PetMatch.exe
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\PetMatch.deps.json
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\PetMatch.runtimeconfig.json
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\PetMatch.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\PetMatch.pdb
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\Azure.Core.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\Azure.Identity.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\Humanizer.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\Microsoft.Build.Framework.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\Microsoft.CodeAnalysis.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\Microsoft.CodeAnalysis.ExternalAccess.RazorCompiler.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\Microsoft.Data.SqlClient.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\Microsoft.Identity.Client.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\Microsoft.Identity.Client.Broker.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\Microsoft.Identity.Client.NativeInterop.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\Microsoft.SqlServer.Server.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\Microsoft.VisualStudio.SolutionPersistence.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\Mono.TextTemplating.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\Newtonsoft.Json.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\System.ClientModel.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\System.CodeDom.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\System.Composition.AttributedModel.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\System.Composition.Convention.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\System.Composition.Hosting.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\System.Composition.Runtime.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\System.Composition.TypedParts.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\System.Configuration.ConfigurationManager.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\System.Memory.Data.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\cs\Microsoft.Data.SqlClient.resources.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\de\Microsoft.Data.SqlClient.resources.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\es\Microsoft.Data.SqlClient.resources.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\it\Microsoft.Data.SqlClient.resources.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\pl\Microsoft.Data.SqlClient.resources.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\tr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\runtimes\unix\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\runtimes\win\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\runtimes\linux-x64\native\libmsalruntime.so
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\runtimes\osx-arm64\native\msalruntime_arm64.dylib
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\runtimes\osx-x64\native\msalruntime.dylib
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\runtimes\win-arm64\native\msalruntime_arm64.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\runtimes\win-x64\native\msalruntime.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\runtimes\win-x86\native\msalruntime_x86.dll
+C:\Users\42820593895\Documents\PetMatch\bin\Debug\net10.0\runtimes\win\lib\net10.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\42820593895\Documents\PetMatch\obj\Debug\net10.0\PetMatch.csproj.AssemblyReference.cache
+C:\Users\42820593895\Documents\PetMatch\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\42820593895\Documents\PetMatch\obj\Debug\net10.0\PetMatch.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\42820593895\Documents\PetMatch\obj\Debug\net10.0\PetMatch.AssemblyInfoInputs.cache
+C:\Users\42820593895\Documents\PetMatch\obj\Debug\net10.0\PetMatch.AssemblyInfo.cs
+C:\Users\42820593895\Documents\PetMatch\obj\Debug\net10.0\PetMatch.csproj.CoreCompileInputs.cache
+C:\Users\42820593895\Documents\PetMatch\obj\Debug\net10.0\PetMatch.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\42820593895\Documents\PetMatch\obj\Debug\net10.0\PetMatch.RazorAssemblyInfo.cache
+C:\Users\42820593895\Documents\PetMatch\obj\Debug\net10.0\PetMatch.RazorAssemblyInfo.cs
+C:\Users\42820593895\Documents\PetMatch\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Users\42820593895\Documents\PetMatch\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Users\42820593895\Documents\PetMatch\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Users\42820593895\Documents\PetMatch\obj\Debug\net10.0\scopedcss\bundle\PetMatch.styles.css
+C:\Users\42820593895\Documents\PetMatch\obj\Debug\net10.0\compressed\7ektxws7qu-{0}-diluwuslo9-diluwuslo9.gz
+C:\Users\42820593895\Documents\PetMatch\obj\Debug\net10.0\compressed\5fr92ckzzi-{0}-61n19gt1b8-61n19gt1b8.gz
+C:\Users\42820593895\Documents\PetMatch\obj\Debug\net10.0\compressed\ptvygsxggo-{0}-73q6zuz3ej-73q6zuz3ej.gz
+C:\Users\42820593895\Documents\PetMatch\obj\Debug\net10.0\compressed\1n4xh09756-{0}-tpq4jdoqu1-tpq4jdoqu1.gz
+C:\Users\42820593895\Documents\PetMatch\obj\Debug\net10.0\compressed\wtk8qo9pur-{0}-envoutqdft-envoutqdft.gz
+C:\Users\42820593895\Documents\PetMatch\obj\Debug\net10.0\compressed\os4nqdi0uz-{0}-tz5rth789g-tz5rth789g.gz
+C:\Users\42820593895\Documents\PetMatch\obj\Debug\net10.0\compressed\3dltpw4dwk-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
+C:\Users\42820593895\Documents\PetMatch\obj\Debug\net10.0\compressed\lymwyv5ar9-{0}-bqjiyaj88i-bqjiyaj88i.gz
+C:\Users\42820593895\Documents\PetMatch\obj\Debug\net10.0\compressed\2ym52jq4og-{0}-c2jlpeoesf-c2jlpeoesf.gz
+C:\Users\42820593895\Documents\PetMatch\obj\Debug\net10.0\compressed\5yn739tia2-{0}-erw9l3u2r3-erw9l3u2r3.gz
+C:\Users\42820593895\Documents\PetMatch\obj\Debug\net10.0\compressed\6aztalgxyl-{0}-aexeepp0ev-aexeepp0ev.gz
+C:\Users\42820593895\Documents\PetMatch\obj\Debug\net10.0\compressed\g7e07w9v3i-{0}-d7shbmvgxk-d7shbmvgxk.gz
+C:\Users\42820593895\Documents\PetMatch\obj\Debug\net10.0\compressed\o9frnqa1lz-{0}-ausgxo2sd3-ausgxo2sd3.gz
+C:\Users\42820593895\Documents\PetMatch\obj\Debug\net10.0\compressed\s3i4ymq3ro-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+C:\Users\42820593895\Documents\PetMatch\obj\Debug\net10.0\compressed\hxvvung1xu-{0}-cosvhxvwiu-cosvhxvwiu.gz
+C:\Users\42820593895\Documents\PetMatch\obj\Debug\net10.0\compressed\y8dbv8p4fw-{0}-ub07r2b239-ub07r2b239.gz
+C:\Users\42820593895\Documents\PetMatch\obj\Debug\net10.0\compressed\2p2ouoidy8-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+C:\Users\42820593895\Documents\PetMatch\obj\Debug\net10.0\compressed\e5stw8dpq4-{0}-b7pk76d08c-b7pk76d08c.gz
+C:\Users\42820593895\Documents\PetMatch\obj\Debug\net10.0\compressed\kfrienwd0b-{0}-fsbi9cje9m-fsbi9cje9m.gz
+C:\Users\42820593895\Documents\PetMatch\obj\Debug\net10.0\compressed\rdwufgqzpx-{0}-rzd6atqjts-rzd6atqjts.gz
+C:\Users\42820593895\Documents\PetMatch\obj\Debug\net10.0\compressed\tcvtryx1i8-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+C:\Users\42820593895\Documents\PetMatch\obj\Debug\net10.0\compressed\x0hshhmqer-{0}-dxx9fxp4il-dxx9fxp4il.gz
+C:\Users\42820593895\Documents\PetMatch\obj\Debug\net10.0\compressed\on5q70mhpo-{0}-jd9uben2k1-jd9uben2k1.gz
+C:\Users\42820593895\Documents\PetMatch\obj\Debug\net10.0\compressed\fx1yt5lf5j-{0}-khv3u5hwcm-khv3u5hwcm.gz
+C:\Users\42820593895\Documents\PetMatch\obj\Debug\net10.0\compressed\ym7bslf2dz-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+C:\Users\42820593895\Documents\PetMatch\obj\Debug\net10.0\compressed\dhcx13qfev-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+C:\Users\42820593895\Documents\PetMatch\obj\Debug\net10.0\compressed\st96xdqkir-{0}-c2oey78nd0-c2oey78nd0.gz
+C:\Users\42820593895\Documents\PetMatch\obj\Debug\net10.0\compressed\y6d8skzerx-{0}-tdbxkamptv-tdbxkamptv.gz
+C:\Users\42820593895\Documents\PetMatch\obj\Debug\net10.0\compressed\2tgwrjeefk-{0}-j5mq2jizvt-j5mq2jizvt.gz
+C:\Users\42820593895\Documents\PetMatch\obj\Debug\net10.0\compressed\bl5b8t922r-{0}-06098lyss8-06098lyss8.gz
+C:\Users\42820593895\Documents\PetMatch\obj\Debug\net10.0\compressed\pvg8onuo2h-{0}-nvvlpmu67g-nvvlpmu67g.gz
+C:\Users\42820593895\Documents\PetMatch\obj\Debug\net10.0\compressed\puq61z1ibs-{0}-s35ty4nyc5-s35ty4nyc5.gz
+C:\Users\42820593895\Documents\PetMatch\obj\Debug\net10.0\compressed\7e19ryuehl-{0}-pj5nd1wqec-pj5nd1wqec.gz
+C:\Users\42820593895\Documents\PetMatch\obj\Debug\net10.0\compressed\0v7ryuldpa-{0}-46ein0sx1k-46ein0sx1k.gz
+C:\Users\42820593895\Documents\PetMatch\obj\Debug\net10.0\compressed\kv2hfui76n-{0}-v0zj4ognzu-v0zj4ognzu.gz
+C:\Users\42820593895\Documents\PetMatch\obj\Debug\net10.0\compressed\aaeu2z77by-{0}-37tfw0ft22-37tfw0ft22.gz
+C:\Users\42820593895\Documents\PetMatch\obj\Debug\net10.0\compressed\byr97nk9sh-{0}-hrwsygsryq-hrwsygsryq.gz
+C:\Users\42820593895\Documents\PetMatch\obj\Debug\net10.0\compressed\jtaiwpy4jx-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+C:\Users\42820593895\Documents\PetMatch\obj\Debug\net10.0\compressed\9na0r4xwco-{0}-ft3s53vfgj-ft3s53vfgj.gz
+C:\Users\42820593895\Documents\PetMatch\obj\Debug\net10.0\compressed\9hpo5qh3t1-{0}-6cfz1n2cew-6cfz1n2cew.gz
+C:\Users\42820593895\Documents\PetMatch\obj\Debug\net10.0\compressed\mk4p44x87l-{0}-6pdc2jztkx-6pdc2jztkx.gz
+C:\Users\42820593895\Documents\PetMatch\obj\Debug\net10.0\compressed\71pnm3jic2-{0}-493y06b0oq-493y06b0oq.gz
+C:\Users\42820593895\Documents\PetMatch\obj\Debug\net10.0\compressed\r8ub23ifi1-{0}-iovd86k7lj-iovd86k7lj.gz
+C:\Users\42820593895\Documents\PetMatch\obj\Debug\net10.0\compressed\e5kua6dzy0-{0}-vr1egmr9el-vr1egmr9el.gz
+C:\Users\42820593895\Documents\PetMatch\obj\Debug\net10.0\compressed\73yx8r4pzm-{0}-kbrnm935zg-kbrnm935zg.gz
+C:\Users\42820593895\Documents\PetMatch\obj\Debug\net10.0\compressed\9b2nz7dtj0-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+C:\Users\42820593895\Documents\PetMatch\obj\Debug\net10.0\compressed\ynbswtra0s-{0}-y7v9cxd14o-y7v9cxd14o.gz
+C:\Users\42820593895\Documents\PetMatch\obj\Debug\net10.0\compressed\drw4sgzryz-{0}-notf2xhcfb-notf2xhcfb.gz
+C:\Users\42820593895\Documents\PetMatch\obj\Debug\net10.0\compressed\x9kwgybp2d-{0}-h1s4sie4z3-h1s4sie4z3.gz
+C:\Users\42820593895\Documents\PetMatch\obj\Debug\net10.0\compressed\zy55tg2iun-{0}-63fj8s7r0e-63fj8s7r0e.gz
+C:\Users\42820593895\Documents\PetMatch\obj\Debug\net10.0\compressed\25ker43fi1-{0}-0j3bgjxly4-0j3bgjxly4.gz
+C:\Users\42820593895\Documents\PetMatch\obj\Debug\net10.0\compressed\ccedd3yjax-{0}-47otxtyo56-47otxtyo56.gz
+C:\Users\42820593895\Documents\PetMatch\obj\Debug\net10.0\compressed\4q7bz1uyr1-{0}-4v8eqarkd7-4v8eqarkd7.gz
+C:\Users\42820593895\Documents\PetMatch\obj\Debug\net10.0\compressed\teh3769iow-{0}-356vix0kms-356vix0kms.gz
+C:\Users\42820593895\Documents\PetMatch\obj\Debug\net10.0\compressed\q6ocrqlls3-{0}-83jwlth58m-83jwlth58m.gz
+C:\Users\42820593895\Documents\PetMatch\obj\Debug\net10.0\compressed\0d85vnjtxa-{0}-mrlpezrjn3-mrlpezrjn3.gz
+C:\Users\42820593895\Documents\PetMatch\obj\Debug\net10.0\compressed\b0ew1gx1vf-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+C:\Users\42820593895\Documents\PetMatch\obj\Debug\net10.0\compressed\awce0mf88p-{0}-ag7o75518u-ag7o75518u.gz
+C:\Users\42820593895\Documents\PetMatch\obj\Debug\net10.0\compressed\t7wscqxb2k-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
+C:\Users\42820593895\Documents\PetMatch\obj\Debug\net10.0\compressed\7c5kot00bw-{0}-0i3buxo5is-0i3buxo5is.gz
+C:\Users\42820593895\Documents\PetMatch\obj\Debug\net10.0\compressed\e8bs589h16-{0}-o1o13a6vjx-o1o13a6vjx.gz
+C:\Users\42820593895\Documents\PetMatch\obj\Debug\net10.0\compressed\ur3laki3a3-{0}-ttgo8qnofa-ttgo8qnofa.gz
+C:\Users\42820593895\Documents\PetMatch\obj\Debug\net10.0\compressed\ugesunhcy3-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+C:\Users\42820593895\Documents\PetMatch\obj\Debug\net10.0\compressed\s90lyl9uo4-{0}-muycvpuwrr-muycvpuwrr.gz
+C:\Users\42820593895\Documents\PetMatch\obj\Debug\net10.0\compressed\eykqjbwzka-{0}-87fc7y1x7t-87fc7y1x7t.gz
+C:\Users\42820593895\Documents\PetMatch\obj\Debug\net10.0\compressed\ujfs8ap441-{0}-mlv21k5csn-mlv21k5csn.gz
+C:\Users\42820593895\Documents\PetMatch\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\42820593895\Documents\PetMatch\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Users\42820593895\Documents\PetMatch\obj\Debug\net10.0\staticwebassets.development.json
+C:\Users\42820593895\Documents\PetMatch\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Users\42820593895\Documents\PetMatch\obj\Debug\net10.0\swae.build.ex.cache
+C:\Users\42820593895\Documents\PetMatch\obj\Debug\net10.0\PetMatch.csproj.Up2Date
+C:\Users\42820593895\Documents\PetMatch\obj\Debug\net10.0\PetMatch.dll
+C:\Users\42820593895\Documents\PetMatch\obj\Debug\net10.0\refint\PetMatch.dll
+C:\Users\42820593895\Documents\PetMatch\obj\Debug\net10.0\PetMatch.pdb
+C:\Users\42820593895\Documents\PetMatch\obj\Debug\net10.0\PetMatch.genruntimeconfig.cache
+C:\Users\42820593895\Documents\PetMatch\obj\Debug\net10.0\ref\PetMatch.dll

@@ -1,0 +1,19 @@
+@model LoginViewModel
+@{ ViewData["Title"] = "Entrar"; ViewData["SemTopo"] = true; }
+
+<div class="login">
+    <a asp-controller="Home" asp-action="Index"><img src="~/img/LogoLogin.svg" alt="PetMatch, voltar ao início" /></a>
+    <form asp-action="Index" method="post" novalidate>
+        <input type="hidden" asp-for="ReturnUrl" />
+        <div asp-validation-summary="ModelOnly" class="erro"></div>
+        <label asp-for="Email">Email</label>
+        <input asp-for="Email" placeholder="digite seu email" autocomplete="email" />
+        <span asp-validation-for="Email"></span>
+        <label asp-for="Senha"></label>
+        <input asp-for="Senha" placeholder="digite sua senha" autocomplete="current-password" />
+        <span asp-validation-for="Senha"></span>
+        <button class="btn btn--entrar">ENTRAR</button>
+    </form>
+</div>
+
+@section Scripts { <partial name="_ValidationScriptsPartial" /> }

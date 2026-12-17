@@ -1,0 +1,26 @@
+@model List<Usuario>
+@{ ViewData["Title"] = "Listagem de Usuários"; }
+
+<section class="lista">
+    <h1>Listagem de Usuários</h1>
+    <table>
+        <thead><tr><th>Nome</th><th>E-mail</th><th>Tipo</th><th></th></tr></thead>
+        <tbody>
+        @foreach (var x in Model)
+        {
+            <tr>
+                <td>@if (x.Foto != null) { <img class="avatar" src="@x.Foto" alt="" /> } else { <span class="avatar">&#128100;&#xFE0E;</span> } @x.NomeCompleto</td>
+                <td>@x.Email</td>
+                <td>@(x.TipoUsuario == "admin" ? "Administrador" : "Usuário")</td>
+                <td class="acoes">
+                    <a asp-controller="Usuario" asp-action="Edit" asp-route-id="@x.IdUsuario" title="Editar" aria-label="Editar">&#9998;</a>
+                    <form asp-controller="Usuario" asp-action="Delete" asp-route-id="@x.IdUsuario" method="post" data-msg="Excluir @x.NomeCompleto e todos os pets dessa pessoa?" onsubmit="return confirm(this.dataset.msg)">
+                        <button title="Excluir" aria-label="Excluir">&#128465;&#xFE0E;</button>
+                    </form>
+                </td>
+            </tr>
+        }
+        </tbody>
+    </table>
+    @if (!Model.Any()) { <p>Nenhum registro encontrado.</p> }
+</section>

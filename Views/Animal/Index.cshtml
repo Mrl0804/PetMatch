@@ -1,0 +1,41 @@
+@model List<Animal>
+@{ ViewData["Title"] = "Listagem de Pets"; }
+
+@functions {
+    string Idade(DateOnly? nasc)
+    {
+        if (nasc is not DateOnly n) return "-";
+        var hoje = DateOnly.FromDateTime(DateTime.Today);
+        var meses = (hoje.Year - n.Year) * 12 + hoje.Month - n.Month - (hoje.Day < n.Day ? 1 : 0);
+        if (meses < 12) return meses == 1 ? "1 mês" : $"{meses} meses";
+        return meses < 24 ? "1 ano" : $"{meses / 12} anos";
+    }
+}
+
+<section class="lista">
+    <h1>Listagem de Pets</h1>
+    <table>
+        <thead><tr><th>Nome</th><th>Espécie</th><th>Gênero</th><th>Cor</th><th>Nascimento</th><th>Idade</th><th>Responsável</th><th>Ações</th></tr></thead>
+        <tbody>
+        @foreach (var x in Model)
+        {
+            <tr>
+                <td>@if (x.Foto != null) { <img class="avatar" src="@x.Foto" alt="" onerror="this.outerHTML='<span class=avatar>&#128100;</span>'" /> } else { <span class="avatar">&#128100;&#xFE0E;</span> } @x.Nome</td>
+                <td>@x.Especie</td>
+                <td>@x.Genero</td>
+                <td>@x.Cor</td>
+                <td>@x.DataNascimento?.ToString("dd/MM/yyyy")</td>
+                <td>@Idade(x.DataNascimento)</td>
+                <td>@x.IdUsuarioNavigation.NomeCompleto</td>
+                <td class="acoes">
+                                        <a asp-controller="Animal" asp-action="Edit" asp-route-id="@x.IdAnimal" title="Editar" aria-label="Editar">&#9998; Editar</a>
+                    <form asp-controller="Animal" asp-action="Delete" asp-route-id="@x.IdAnimal" method="post" data-msg="Excluir @x.Nome?" onsubmit="return confirm(this.dataset.msg)">
+                        <button title="Excluir" aria-label="Excluir">&#128465;&#xFE0E; Excluir</button>
+                    </form>
+                </td>
+            </tr>
+        }
+        </tbody>
+    </table>
+    @if (!Model.Any()) { <p>Nenhum registro encontrado.</p> }
+</section>
